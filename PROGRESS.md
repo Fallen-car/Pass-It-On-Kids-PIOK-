@@ -1,21 +1,20 @@
 # Progress Log
 
 ## Completed
-- [x] Read full SRS (`Pass It On Software Requirements Specification.md`)
-- [x] Verified environment: Flutter 3.41.6, Dart 3.11.4, Android SDK 36.1.0, Temurin JDK 21
-- [x] Scaffolded Flutter project `com.passiton.pass_it_on` (android, ios)
+- [x] Phase 1: Scaffold Flutter project, dependencies, Android manifest, planning docs, git init
+- [x] Phase 2: Core domain models, constants, canonical encoding & abstract interfaces
+- [x] Phase 3: Identity, Ed25519 signing, verification, validation pipeline
+- [x] Phase 4: Drift SQLite schema (`build_runner`), DAOs, repositories, expiry cleanup
+- [x] Phase 5: 5-step sync protocol engine, `NearbyConnectionsTransport`, `NoopSyncTransport`, `InMemoryLoopbackTransport`
+- [x] Phase 6: Photo EXIF stripping/compression + SHA-256 blob store, local notifications, background duty-cycle policy, permission service
+- [x] Phase 7: Material 3 UI screens (9 screens) & Riverpod wiring
+- [x] Phase 8: Quality gates (`flutter analyze`: 0 issues, `flutter test`: 30/30 passed, `flutter build apk --debug`: succeeded), `README.md`, `FINAL_REPORT.md`
 
 ## In Progress
-- [ ] Phase 1: Configure `pubspec.yaml`, Android manifest, planning docs, initial git commit
+- None
 
 ## Next
-- [ ] Phase 2: Core domain models, constants, canonical encoding & abstract interfaces
-- [ ] Phase 3: Identity, Ed25519 signing, verification, validation pipeline
-- [ ] Phase 4: Drift SQLite schema, DAOs, repositories, expiry cleanup
-- [ ] Phase 5: Sync protocol engine, `NearbyConnectionsTransport`, `NoopSyncTransport`
-- [ ] Phase 6: Photo attachments, local notifications, background sync service
-- [ ] Phase 7: Material 3 UI screens & Riverpod wiring
-- [ ] Phase 8: Unit/widget/integration tests, `flutter analyze`, `flutter build apk --debug`, `README.md`, `FINAL_REPORT.md`
+- Hardware testing on 2+ physical Android devices (see `FINAL_REPORT.md`).
 
 ## Blockers
-None yet.
+None.
